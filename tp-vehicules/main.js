@@ -71,7 +71,7 @@ const pourChaque = (liste, action) => {
 
 // ===== Partie 4 · Interroger la collection =====
 
-
+//test git
 // ===== Partie 5 · Modules =====
 // (créez utils.js, puis importez ici)
 
